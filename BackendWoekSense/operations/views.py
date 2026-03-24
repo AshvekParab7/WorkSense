@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+ 
 from rest_framework import viewsets, permissions
 from .models import Task
 from .serializers import TaskSerializer
@@ -35,7 +35,7 @@ class TaskViewSet(viewsets.ModelViewSet):
 
     def perform_create(self, serializer):
         serializer.save(created_by=self.request.user)
-=======
+  
 from rest_framework import status, viewsets
 from rest_framework.decorators import action
 from rest_framework.response import Response
@@ -532,4 +532,4 @@ def get_worker_metrics(request):
             {'error': str(e)},
             status=status.HTTP_500_INTERNAL_SERVER_ERROR
         )
->>>>>>> copilot/vscode-mn4q5as7-92i0
+   

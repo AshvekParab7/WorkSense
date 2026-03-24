@@ -38,7 +38,7 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-<<<<<<< HEAD
+ 
     # Third-party
     'rest_framework',
     'rest_framework_simplejwt',
@@ -49,7 +49,7 @@ INSTALLED_APPS = [
     'operations',
     'fleet',
     'iot_assets',
-=======
+  
     
     # Third party apps
     'rest_framework',
@@ -61,7 +61,7 @@ INSTALLED_APPS = [
     'fleet',
     'iot_assets',
     'operations',
->>>>>>> copilot/vscode-mn4q5as7-92i0
+   
     'reports',
 ]
 
@@ -148,7 +148,7 @@ STATIC_URL = 'static/'
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
-<<<<<<< HEAD
+ 
 # Custom user model
 AUTH_USER_MODEL = 'accounts.User'
 
@@ -160,7 +160,7 @@ REST_FRAMEWORK = {
     'DEFAULT_PERMISSION_CLASSES': (
         'rest_framework.permissions.IsAuthenticated',
     ),
-=======
+  
 
 # Media files (uploaded files)
 MEDIA_URL = '/media/'
@@ -217,12 +217,12 @@ REST_FRAMEWORK = {
         'rest_framework.parsers.MultiPartParser',
         'rest_framework.parsers.FormParser',
     ],
->>>>>>> copilot/vscode-mn4q5as7-92i0
+   
     'DEFAULT_PAGINATION_CLASS': 'rest_framework.pagination.PageNumberPagination',
     'PAGE_SIZE': 20,
 }
 
-<<<<<<< HEAD
+ 
 # JWT settings
 SIMPLE_JWT = {
     'ACCESS_TOKEN_LIFETIME': timedelta(hours=8),
@@ -239,9 +239,9 @@ CORS_ALLOW_ALL_ORIGINS = DEBUG  # True in dev; set CORS_ALLOWED_ORIGINS list in 
 GEOFENCE_LAT = 33.6844
 GEOFENCE_LNG = 73.0479
 GEOFENCE_RADIUS_M = 200
-=======
+  
 
 # ML Models Configuration
 ML_MODELS_DIR = BASE_DIR / 'ml_models'
 VIT_MODEL_PATH = ML_MODELS_DIR / 'models' / 'vit_cleaning_detector' / 'best_model'
->>>>>>> copilot/vscode-mn4q5as7-92i0
+   

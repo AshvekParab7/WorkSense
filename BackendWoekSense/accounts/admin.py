@@ -1,5 +1,5 @@
 from django.contrib import admin
-<<<<<<< HEAD
+ 
 from django.contrib.auth.admin import UserAdmin
 from .models import User
 
@@ -14,7 +14,7 @@ class CustomUserAdmin(UserAdmin):
     add_fieldsets = UserAdmin.add_fieldsets + (
         ('WorkSense', {'fields': ('role', 'phone', 'department', 'employee_id')}),
     )
-=======
+  
 from .models import UserProfile, DeviceSession
 
 
@@ -45,4 +45,4 @@ class DeviceSessionAdmin(admin.ModelAdmin):
         ('Timestamps', {'fields': ('login_timestamp', 'last_activity', 'expires_at')}),
     )
 
->>>>>>> copilot/vscode-mn4q5as7-92i0
+   

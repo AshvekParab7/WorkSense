@@ -1,9 +1,9 @@
 from rest_framework import serializers
-<<<<<<< HEAD
+ 
 from .models import CitizenComplaint, HeatmapDataPoint
 
 # Placeholder - serializers to be extended
-=======
+  
 from .models import Report
 
 

@@ -1,5 +1,5 @@
 from rest_framework import serializers
-<<<<<<< HEAD
+ 
 from .models import AttendanceRecord
 
 
@@ -17,7 +17,7 @@ class AttendanceRecordSerializer(serializers.ModelSerializer):
             'created_at', 'updated_at',
         ]
         read_only_fields = ['id', 'created_at', 'updated_at']
-=======
+  
 from .models import WorkZone, AttendanceLog
 
 
@@ -64,4 +64,4 @@ class AttendanceLogSerializer(serializers.ModelSerializer):
             'rejection_reason',
         ]
         read_only_fields = ['id', 'clock_in_time']
->>>>>>> copilot/vscode-mn4q5as7-92i0
+   

@@ -104,7 +104,7 @@ class DatasetPreparator:
             instructions_file = clean_dir / "README.txt"
             instructions = """
 MANUAL STEP REQUIRED:
-====================
+    ======
 
 Add clean environment images to this directory for training.
 

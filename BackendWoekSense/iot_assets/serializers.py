@@ -1,9 +1,9 @@
 from rest_framework import serializers
-<<<<<<< HEAD
+ 
 from .models import SmartDustbin, BinVolumeData, AlertEvent
 
 # Placeholder - serializers to be extended
-=======
+  
 from .models import IoTDevice, SensorReading
 
 

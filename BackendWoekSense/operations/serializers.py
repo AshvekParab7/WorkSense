@@ -1,5 +1,5 @@
 from rest_framework import serializers
-<<<<<<< HEAD
+ 
 from .models import Task
 
 
@@ -17,7 +17,7 @@ class TaskSerializer(serializers.ModelSerializer):
             'created_at', 'updated_at',
         ]
         read_only_fields = ['id', 'created_at', 'updated_at', 'created_by']
-=======
+  
 from .models import Task, TaskProof, TaskSLA
 
 
@@ -87,4 +87,4 @@ class TaskProofUploadSerializer(serializers.Serializer):
             raise serializers.ValidationError("Task not found.")
         return value
 
->>>>>>> copilot/vscode-mn4q5as7-92i0
+   

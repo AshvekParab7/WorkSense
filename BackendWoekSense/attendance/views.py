@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+ 
 import math
 from django.conf import settings
 from django.utils import timezone
@@ -78,7 +78,7 @@ class AttendanceViewSet(viewsets.ModelViewSet):
         record.clock_out_lng = request.data.get('longitude')
         record.save()
         return Response(AttendanceRecordSerializer(record).data, status=status.HTTP_200_OK)
-=======
+  
 from rest_framework import status, viewsets
 from rest_framework.decorators import action
 from rest_framework.response import Response
@@ -237,4 +237,4 @@ class AttendanceViewSet(viewsets.ViewSet):
         serializer = WorkZoneSerializer(zones, many=True)
         return Response(serializer.data, status=status.HTTP_200_OK)
 
->>>>>>> copilot/vscode-mn4q5as7-92i0
+   

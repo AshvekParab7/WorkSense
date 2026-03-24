@@ -69,7 +69,7 @@ class AttendanceLog(models.Model):
     def __str__(self):
         return f"{self.user.username} - {self.clock_in_time} ({self.attendance_status})"
 
-<<<<<<< HEAD
+ 
 
 class AttendanceRecord(models.Model):
     STATUS_CHOICES = [
@@ -109,5 +109,5 @@ class AttendanceRecord(models.Model):
 
     def __str__(self):
         return f"{self.user.username} – {self.date} ({self.status})"
-=======
->>>>>>> copilot/vscode-mn4q5as7-92i0
+  
+   

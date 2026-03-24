@@ -52,7 +52,7 @@ class DeviceSession(models.Model):
     def is_active(self):
         return self.status == 'ACTIVE' and timezone.now() < self.expires_at
 
-<<<<<<< HEAD
+ 
 
 class User(AbstractUser):
     ROLE_CHOICES = [
@@ -70,5 +70,5 @@ class User(AbstractUser):
 
     def __str__(self):
         return f"{self.username} ({self.role})"
-=======
->>>>>>> copilot/vscode-mn4q5as7-92i0
+  
+   

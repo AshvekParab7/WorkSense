@@ -1,22 +1,22 @@
-<<<<<<< HEAD
+ 
 from django.contrib.auth import get_user_model
 from rest_framework import serializers
 from rest_framework_simplejwt.serializers import TokenObtainPairSerializer
 
 User = get_user_model()
 
-=======
+  
 from rest_framework import serializers
 from django.contrib.auth.models import User
 from .models import UserProfile, DeviceSession
 from django.utils import timezone
 from datetime import timedelta
->>>>>>> copilot/vscode-mn4q5as7-92i0
+   
 
 class UserSerializer(serializers.ModelSerializer):
     class Meta:
         model = User
-<<<<<<< HEAD
+ 
         fields = ['id', 'username', 'email', 'first_name', 'last_name',
                   'role', 'phone', 'department', 'employee_id', 'is_active']
         read_only_fields = ['id']
@@ -45,7 +45,7 @@ class WorkSenseTokenSerializer(TokenObtainPairSerializer):
         data['user_id'] = self.user.id
         data['username'] = self.user.username
         return data
-=======
+  
         fields = ['id', 'username', 'email', 'first_name', 'last_name']
         read_only_fields = ['id']
 
@@ -255,4 +255,4 @@ class DeviceRegistrationSerializer(serializers.Serializer):
             'is_registered': is_registered,
             'message': message
         }
->>>>>>> copilot/vscode-mn4q5as7-92i0
+   

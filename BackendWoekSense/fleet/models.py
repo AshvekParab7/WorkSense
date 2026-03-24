@@ -66,7 +66,7 @@ class RouteDeviation(models.Model):
     def __str__(self):
         return f"{self.vehicle.vehicle_id} - Skipped {self.skipped_stop_id}"
 
-<<<<<<< HEAD
+ 
 
 class Vehicle(models.Model):
     STATUS_CHOICES = [
@@ -107,5 +107,5 @@ class VehicleLocation(models.Model):
 
     def __str__(self):
         return f"{self.vehicle.registration} @ {self.timestamp}"
-=======
->>>>>>> copilot/vscode-mn4q5as7-92i0
+  
+   

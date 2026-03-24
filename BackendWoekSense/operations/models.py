@@ -6,7 +6,7 @@ from django.utils import timezone
 
 
 class Task(models.Model):
-<<<<<<< HEAD
+ 
     PRIORITY_CHOICES = [
         ('low', 'Low'),
         ('medium', 'Medium'),
@@ -52,7 +52,7 @@ class Task(models.Model):
 
     def __str__(self):
         return f"[{self.priority.upper()}] {self.title} – {self.status}"
-=======
+  
     """Tasks assigned to workers"""
     TASK_TYPE_CHOICES = [
         ('SWEEPING', 'Sweeping'),
@@ -211,4 +211,4 @@ class CleaningMetrics(models.Model):
     
     def __str__(self):
         return f"Metrics for {self.worker.username}"
->>>>>>> copilot/vscode-mn4q5as7-92i0
+   
